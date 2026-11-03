@@ -23,7 +23,7 @@ The first trilingual study document is available, with PDFs, LaTeX sources, publ
 | Category | Content | Status |
 | --- | --- | --- |
 | Mathematics | Concepts, proofs, and derivations | To be added |
-| Physics | [Landau: tensors and relativistic kinematics](notes/physics/landau-tensors/README.en.md) | v0.7 · ZH / EN / JA |
+| Physics | [Landau: tensors and relativistic kinematics](notes/physics/landau/README.en.md) | v0.7 · ZH / EN / JA |
 
 Use the suffixes `_zh`, `_en`, and `_ja` to distinguish language editions, providing both `.pdf` and `.tex` files. Include any necessary external bibliography files or images that may be redistributed. Follow the instructions in each source document for the compilation engine, fonts, dependencies, and build steps.
 
